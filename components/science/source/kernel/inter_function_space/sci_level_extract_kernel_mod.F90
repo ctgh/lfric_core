@@ -80,7 +80,7 @@ contains
     integer(kind=i_def), intent(in)   :: undf_dst, undf_src
 
     ! Fields
-    real(kind=r_def),    intent(out)  :: field_dst(undf_dst)
+    real(kind=r_def),    intent(inout)  :: field_dst(undf_dst)
     real(kind=r_def),    intent(in)   :: field_src(undf_src)
     integer(kind=i_def), intent(in)   :: layer
     integer(kind=i_def), intent(in)   :: multi

@@ -326,7 +326,7 @@ contains
 
     integer(kind=i_def), intent(in)  :: nlayers, ndf_pid, undf_pid
     integer(kind=i_def), intent(in)  :: map_pid(ndf_pid)
-    real(kind=r_def),    intent(out) :: panel_id(undf_pid)
+    real(kind=r_def),    intent(inout) :: panel_id(undf_pid)
     integer(kind=i_def), intent(in)  :: geometry
     integer(kind=i_def), intent(in)  :: topology
     integer(kind=i_def), intent(in)  :: global_dof_id(undf_pid)
@@ -403,7 +403,7 @@ contains
     integer(kind=i_def), intent(in)  :: ndf_pid, undf_pid
     integer(kind=i_def), intent(in)  :: map(ndf), map_pid(ndf_pid)
     real(kind=r_def),    intent(in)  :: dz(nlayers)
-    real(kind=r_def),    intent(out) :: chi_1(undf), chi_2(undf), chi_3(undf)
+    real(kind=r_def),    intent(inout) :: chi_1(undf), chi_2(undf), chi_3(undf)
     real(kind=r_def),    intent(in)  :: column_coords(3,nverts,nlayers)
     real(kind=r_def),    intent(in)  :: chi_hat_node(3,ndf), chi_hat_vert(nverts,3)
     real(kind=r_def),    intent(in)  :: domain_x, domain_y
@@ -523,7 +523,7 @@ contains
     ! Arguments
     integer(kind=i_def), intent(in)  :: nlayers, ndf, nverts, undf
     integer(kind=i_def), intent(in)  :: map(ndf)
-    real(kind=r_def),    intent(out) :: chi_1(undf), chi_2(undf), chi_3(undf)
+    real(kind=r_def),    intent(inout) :: chi_1(undf), chi_2(undf), chi_3(undf)
     real(kind=r_def),    intent(in)  :: column_coords(3,nverts,nlayers)
     real(kind=r_def),    intent(in)  :: chi_hat_node(3,ndf), chi_hat_vert(nverts,3)
     logical(kind=l_def), intent(in)  :: to_rotate
@@ -641,7 +641,7 @@ contains
     ! Arguments
     integer(kind=i_def), intent(in)  :: nlayers, ndf, nverts, undf
     integer(kind=i_def), intent(in)  :: map(ndf)
-    real(kind=r_def),    intent(out) :: chi_1(undf), chi_2(undf), chi_3(undf)
+    real(kind=r_def),    intent(inout) :: chi_1(undf), chi_2(undf), chi_3(undf)
     real(kind=r_def),    intent(in)  :: column_coords(3,nverts,nlayers)
     real(kind=r_def),    intent(in)  :: chi_hat_node(3,ndf), chi_hat_vert(nverts,3)
     logical(kind=l_def), intent(in)  :: to_rotate
